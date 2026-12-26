@@ -26,11 +26,7 @@
       "startDate": "2021-09-01",
       "endDate": "2025-05-01",
       "score": "",
-      "courses": ["Complex Analysis","Abstract Algebra", "Partial Differential Equations", "Linear Algebra", "Multivariable Calculus",
-      "Advanced Electromagnetic Theory","Quantum Mechanics", "Advanced Classical Mechanics",
-        "Data Science",  "Software Engineering","Data Structures and Algorithms",
-        "Computational Linguistics",  "Machine Learning", "Computer Vision"
-           ],
+      "courses": "",
       "summary": "Activities: Brown Formula Racing, Society of Women Engineers, Women in Physics, Women Build at Brown"
     }
   ],
