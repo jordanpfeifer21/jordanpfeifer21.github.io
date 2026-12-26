@@ -36,14 +36,13 @@
   ],
   "work": [
     {
-      "name": "Vatn Systems (AUV)",
+      "name": "Vatn Systems (AUV Startup)",
       "position": "Guidance, Navigation, and Controls Engineer",
       "url": "https://www.vatnsystems.com/",
       "startDate": "2025-01-01",
       "endDate": "",
       "summary": "",
       "highlights": [
-        "Architected the primary algorithm for Vatn’s navigation system."
 
       ]
     },
@@ -55,11 +54,11 @@
       "endDate": "2025-06-01",
       "summary": "",
       "highlights": [
-        "Designing, implementing, and training convolutional autoencoders and graph neural networks to identify anomalous particle jets in noisy, high-dimensional physics datasets.",
-        "Leading end-to-end data pipeline development, including data preprocessing, data cleaning, imputation, feature engineering, and regression analysis.",
-        "Using techniques such as recursive feature elimination to select the most important features for training, improving accuracy and reducing computational cost.",
-        "Conducting comprehensive evaluation of model performance using cross-validation, hyperparameter tuning, model comparison, and ROC-AUC curves across multiple types of jets to select the most robust approach.",
-        "Monitoring trigger rates sensitive to HCAL (Hadronic Calorimeter) conditions to validate the expected experimental conditions."
+        "Designed, implemented, and trained fully-connected autoencoders, graph neural networks, and transformers to identify boosted W-boson jets against a simulated QCD background (190,000 simulated jets).",
+        "Led end-to-end data pipeline development, including data preprocessing, data cleaning, and feature engineering: filtered out low-quality jets and normalized features to be robust to outliers.",
+        "Conducted evaluation of model performance using k-fold cross-validation, model comparison, and ROC-AUC curves.",
+        "Trained a supervised classifier to set a performance ceiling. Identified weak separability in the input data.",
+        "Monitored trigger rates sensitive to Hadronic Calorimeter (HCAL) conditions to validate expected experimental conditions."
       ]
     },
     {
@@ -67,12 +66,13 @@
       "position": "Astrophysics Research Intern",
       "url": "https://www6.slac.stanford.edu/",
       "startDate": "2022-06-01",
-      "endDate": "2024-06-01",
+      "endDate": "2023-08-01",
       "summary": "",
       "highlights": [
-        "Developing and implementing a novel method for modeling and quantifying galaxy cluster morphologies by applying a high-dimensional polynomial basis to simulated X-ray data using Python.",
-        "Analyzing the developed method and verifying that it separates simulated data into distinct features and substructures apparent in real data when using dimensionality reduction (PCA). Quantifying these relationships with redshift and mass using statistical analysis and computational techniques.",
-        "Establishing a modular framework for generating diverse X-ray data; enabling the creation of datasets with particular astrophysical features or properties, supporting advancements in simulation and model validation."
+        "Co-developed a generative model of galaxy cluster X-ray morphology from 324 simulated clusters: fit Zernike polynomials and applied PCA to obtain an orthogonal basis that generates realistic cluster images without running new hydrodynamical simulations.",
+        "Standardized images with physical priors (self-similar brightness scaling, radius scaling, a standard rotation) to ensure the basis encoded cluster shape rather than size, brightness, or orientation.",
+        "Benchmarked the model against three standard morphology metrics. Found that preserving them required over half of ~500 components because the PCA was not informed by those metrics."
+
       ]
     },
     {
@@ -83,8 +83,7 @@
       "endDate": "2023-12-01",
       "summary": "",
       "highlights": [
-        "Designed and conducted a novel experiment to stimulate G-center single photon emission in a silicon photodiode for quantum applications.",
-        "Prepared silicon wafers, conducted vacuum wafer bonding, employed sputtering techniques, and used a cryostat to stimulate emission."
+        "Designed and conducted a novel experiment to stimulate G-center single photon emission in a silicon photodiode for quantum applications."
       ]
     }
   ],
@@ -93,36 +92,32 @@
       "name": "Brown Formula Racing (FSAE)",
       "roles": [
         {
-          "position": "Former Captain & Current Technical Advisor",
+          "position": "Team Co-Captain",
           "startDate": "2023-03-01",
-          "endDate": "",
+          "endDate": "2024-03-01",
           "highlights": [
-            "Led a team of 40 students to design, simulate, build, and race an FSAE-spec racecar, competing in FSAE Michigan 2024.",
-            "Oversaw high-level engineering decisions, conducted design reviews, and facilitated data acquisition and analysis to help validate 16 subsystems on the car, including a first-year aerodynamics package.",
-            "Directed overall CAD development and ensured design integrity by troubleshooting and refining team-wide CAD models.",
-            "Ensured compliance with competition rules by conducting thorough design checks and integrating regulatory considerations; focused on MVP for early testing phases.",
-            "Improved recruiting and retention of gender minorities on the team by 75%. Led discussions on equity and inclusivity.",
-            "Currently advising students on design, analysis, and manufacturing procedures."
+            "Led a team of 40 students to design, simulate, build, and race an FSAE-spec racecar. Placed 45th of 108 teams at FSAE Michigan 2024, up 35 places from the previous year. Brought the car to running condition by early March, two months earlier than the previous year.", 
+            "Led recruiting that added 20 new members, doubling the team, and paired each with a mentor and a starter project on the car.",
+            "Oversaw high-level engineering decisions, conducted design reviews, and facilitated data acquisition and analysis to validate 16 subsystems on the car, including a first-year aerodynamics package.",
+            "Founded a group for women on the team and improved recruiting and retention of gender minorities by 75%."
           ]
         },
         {
           "position": "Testing Lead",
           "startDate": "2024-03-01",
-          "endDate": "",
+          "endDate": "2025-03-01",
           "highlights": [
-            "Leading and coordinating comprehensive physical testing according to the V-Model framework to ensure peak car performance. Creating detailed testing plans and performing data analysis on results.",
-            "Conducting physical testing on carbon fiber and other composite materials, analyzing failure modes, and quantifying physical properties.",
-            "Directing flowbench and dynamometer testing to validate intake, exhaust, engine, and fuel components.",
-            "Leading a team of 8 students to develop a custom app for race-day data collection and issue logging, enabling streamlined recording of test data, driver feedback, and troubleshooting solutions. Collaborating as a lead software engineer, leveraging React/TypeScript to create a fluid frontend display and Python to establish API endpoints."
+            "Led and coordinated physical testing according to the V-Model framework, including flowbench and dynamometer testing of intake, exhaust, engine, and fuel components. Created testing plans using ABA baselines and Taguchi arrays, analyzed results in Python, and ran 8 full driving days within three weeks of the car’s first drive.",
+            "Led a team of 8 students to develop a custom web app for race-day data collection and issue logging, enabling streamlined recording of test data, driver feedback, and troubleshooting solutions.",
+            "Placed 18th of 120 teams at FSAE Michigan 2025, up 27 places from 2024." 
           ]
         },
         {
           "position": "Powertrain Lead Engineer",
           "startDate": "2024-03-01",
-          "endDate": "",
+          "endDate": "2025-03-01",
           "highlights": [
-            "Designing and manufacturing a fuel system and conducting analysis of E85 vs. 100-octane fuel, performing tradeoff studies on power output, efficiency, car weight, and durability.",
-            "Integrating fuel with intake, exhaust, and engine systems using Ricardo Wave+ simulations and dynamometer testing."
+            "Designed and manufactured a fuel system. Conducted analysis of E85 vs. 100-octane fuel, performing tradeoff studies on power output, efficiency, car weight, and durability; chose 100-octane, which produced 3.4% more peak power in simulation and required 1.7 kg less fuel."
           ]
         },
         {
@@ -130,138 +125,95 @@
           "startDate": "2022-03-01",
           "endDate": "2024-03-01",
           "highlights": [
-            "Designed, built, and implemented a driver-adjustable pedalbox, improving its ability to accommodate 95% of all team members. Conducted FEA for all components to withstand max braking force of 2000N with a FOS of 3.",
-            "Developed detailed Solidworks C"
+            "Designed and built a driver-adjustable pedalbox that accommodates 95% of team members (drivers 5′2″ to 6′4″). Conducted FEA for all components to withstand max braking force of 2000 N with a FOS of 3 on the pedals and 4 on the pedalbox frame."
           ]
         }
       ]
     }
   ],
+
   "awards": [
     {
-      "title": "Karen T. Romer Undergraduate Research Award (UTRA)",
-      "date": "2023-06-01",
-      "awarder": "Brown University",
+      "title": "Wavemaker Fellow",
+      "date": "2026-01-01",
+      "awarder": "Rhode Island Departement of Commerce",
       "url": "",
-      "summary": "$5,500"
+      "summary": "A state fellowship for STEM professionals."
     },
     {
-      "title": "Karen T. Romer Undergraduate Research Award (UTRA)",
-      "date": "2023-09-01",
-      "awarder": "Brown University",
-      "url": "",
-      "summary": "$1,500"
-    },
-    {
-      "title": "SPRINT LINK Award",
+      "title": "SPRINT LINK",
       "date": "2024-06-01",
-      "awarder": "",
+      "awarder": "Brown University",
       "url": "",
-      "summary": "$6,500"
+      "summary": "An award funding a summer internship outside Brown."
+    },
+    {
+      "title": "Karen T. Romer Undergraduate Teaching and Research Award (UTRA)",
+      "date": "2024-06-01",
+      "awarder": "Brown University",
+      "url": "",
+      "summary": "An award funding faculty-mentored research. Awarded twice (Summer & Fall 2023)."
+    },
+    {
+      "title": "DOE Science Undergraduate Laboratory Internship (SULI)",
+      "date": "2024-06-01",
+      "awarder": "Department of Energy",
+      "url": "",
+      "summary": "A DOE-funded research internship at a national laboratory."
     },
     {
       "title": "Top Ten Three-View Drawings",
       "date": "2024-01-01",
       "awarder": "FSAE Michigan",
       "url": "Chosen out of a 120 teams.",
-      "summary": "2024"
-    },
-    {
-      "title": "Top Ten Three-View Drawings",
-      "date": "2025-01-01",
-      "awarder": "FSAE Michigan",
-      "url": "",
-      "summary": "Chosen out of a 120 teams."
+      "summary": "Awarded in 2024 and 2025 for exemplary 3-view drawings made in Solidworks."
     }
   ],
   "skills": [
     {
-      "name": "Software [Programming]",
+      "name": "Software",
       "level": "",
       "icon": "",
       "keywords": [
-        "Python",
-        "Tensorflow",
-        "Pytorch",
-        "ROS2",
-        "Keras",
-        "Julia",
-        "Java",
-        "React",
-        "TypeScript",
-        "C++",
-        "MATLAB",
-        "Linux",
-        "bash/shell scripting",
-        "Github",
-        "matplotlib",
-        "Seaborn",
-        "Firebase/Firestore",
-        "Maven",
-        "HTML",
-        "CSS",
-        "npm",
-        "coffea",
-        "ROOT"
+        "C", 
+        "C++", 
+        "Python", 
+        "Pytorch", 
+        "PyTorch Geometric",
+        "scikit-learn", 
+        "MATLAB", 
+        "SQL (DuckDB)", 
+        "Linux"
       ]
     },
     {
-      "name": "Software [Testing]",
+      "name": "Testing & Debugging",
       "keywords": [
-        "Unit/Integration Testing",
-        "fuzz testing",
-        "JUnit",
-        "Jest"
+        "gdb", 
+        "valgrind", 
+        "Unit/Integration Testing"
       ]
     },
     {
-      "name": "Software [Engineering]",
+      "name": "CAD",
       "keywords": [
-        "SolidWorks",
-        "Fusion360",
-        "Ansys",
-        "Raspberry Pi",
-        "Ricardo Wave+",
-        "MoTeC i2 Pro"
+        "SolidWorks"
       ]
     },
     {
-      "name": "Manufacturing",
+      "name": "Manufacturing & Mechanical Testing",
       "keywords": [
-        "Lathe",
-        "mill",
-        "CNC mill/lathe",
-        "laser cutting",
-        "3D printing",
-        "carbon fiber/composites",
-        "tolerance analysis",
-        "DFM analysis",
-        "rapid prototyping",
-        "GD&T",
-        "soldering",
-        "TIG welding"
-      ]
-    },
-    {
-      "name": "Testing",
-      "keywords": [
-        "Instron",
-        "dynamometer",
-        "flowbench",
-        "Charpy impact testing",
-        "oscilloscope",
-        "multimeter"
-      ]
-    },
-    {
-      "name": "Productivity Tools",
-      "keywords": [
-        "Excel",
-        "Powerpoint",
-        "Word",
-        "Outlook",
-        "Trello",
-        "LaTeX"
+        "Lathe", 
+        "mill", 
+        "CNC mill/lathe", 
+        "welding", 
+        "laser cutting", 
+        "3D printing", 
+        "carbon fiber/composites", 
+        "Instron", 
+        "dynamometer", 
+        "flowbench", 
+        "Charpy impact testing"
       ]
     }
   ],
@@ -269,11 +221,9 @@
     {
       "name": "Personal Interests",
       "keywords": [
-        "Figure skating",
-        "rock climbing",
-        "building cars",
-        "pottery",
-        "baking",
+        "figure skating",
+        "linocut printmaking",
+        "shellfishing",
         "hiking"
       ]
     }
